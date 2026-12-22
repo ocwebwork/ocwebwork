@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shoreline Mobile Detail | Concept rebuild</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/css/demos.css">
+</head>
+<body class="site-shell shore">
+<div class="concept-bar">
+  <span>Concept rebuild. Not a live client site.</span>
+  <a href="/#work">Back to OC Web Work</a>
+</div>
+<header class="wrap-demo topnav">
+  <a class="brand" href="#top">
+    <strong>Shoreline Mobile Detail</strong>
+    <span>We come to the driveway, Dana Point</span>
+  </a>
+  <nav class="navlinks" aria-label="Shoreline Mobile Detail">
+    <a href="#packages">Packages</a>
+    <a href="#book">Book</a>
+    <a href="#call">Contact</a>
+  </nav>
+  <a class="phone-badge" href="#book">Book online</a>
+</header>
+<main id="top">
+  <section class="wrap-demo hero-demo">
+    <div>
+      <h1>A finished car, booked from the driveway.</h1>
+      <p class="lede">Pick a package and a time. The van comes to Dana Point, San Clemente, and nearby towns.</p>
+      <div class="hero-actions">
+        <a class="cta" href="#book">Pick a time</a>
+        <a class="cta-ghost" href="#call">Call now</a>
+      </div>
+    </div>
+    <svg class="hero-art" viewBox="0 0 520 340" role="img" aria-label="Illustrated detailed car with water beads">
+      <rect width="520" height="340" fill="#0C0B0A"/>
+      <circle cx="86" cy="70" r="34" fill="#D4BC8A" fill-opacity="0.9"/>
+      <path d="M0 230 C 120 190, 200 250, 320 214 S 460 180, 520 210 L 520 340 L 0 340 Z" fill="#1A1814"/>
+      <path d="M92 214 h 250 l 46 36 h -340 z" fill="#2A2722"/>
+      <path d="M128 214 l 36 -48 h 120 l 48 48 z" fill="#3A342C"/>
+      <path d="M150 176 h 96" stroke="#D4BC8A" stroke-width="3"/>
+      <circle cx="150" cy="258" r="22" fill="#0C0B0A"/>
+      <circle cx="340" cy="258" r="22" fill="#0C0B0A"/>
+      <circle cx="150" cy="258" r="8" fill="#D4BC8A"/>
+      <circle cx="340" cy="258" r="8" fill="#D4BC8A"/>
+      <circle cx="210" cy="198" r="3" fill="#F6F1E6"/>
+      <circle cx="248" cy="188" r="2.5" fill="#F6F1E6"/>
+      <circle cx="286" cy="202" r="3" fill="#D4BC8A"/>
+      <circle cx="318" cy="190" r="2" fill="#F6F1E6"/>
+      <path d="M40 300 C 140 286, 220 314, 320 296 S 450 280, 500 304" fill="none" stroke="#D4BC8A" stroke-opacity="0.55" stroke-width="2"/>
+    </svg>
+  </section>
+
+  <section class="wrap-demo section-demo" id="packages">
+    <h2>Packages</h2>
+    <p class="sub">Three tiers, with the time and the starting price on the card.</p>
+    <div class="cards">
+      <article class="card">
+        <h3>Express wash</h3>
+        <p>Exterior wash, wheels, and a dry. About 45 minutes.</p>
+        <span class="price">From $65</span>
+      </article>
+      <article class="card">
+        <h3>Interior</h3>
+        <p>Vacuum, wipe-down, and glass. About 90 minutes.</p>
+        <span class="price">From $120</span>
+      </article>
+      <article class="card">
+        <h3>Full detail</h3>
+        <p>Interior and exterior, with a finish pass. About 3 hours.</p>
+        <span class="price">From $220</span>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap-demo section-demo" id="book">
+    <h2>Pick a time</h2>
+    <p class="sub">This booking preview is part of the concept. It does not send a real appointment.</p>
+    <div class="booker">
+      <div>
+        <p class="sub">Package</p>
+        <div class="pick-row" data-pick-group="package" role="group" aria-label="Package">
+          <button type="button" aria-pressed="false">Express wash</button>
+          <button type="button" aria-pressed="false">Interior</button>
+          <button type="button" aria-pressed="true">Full detail</button>
+        </div>
+      </div>
+      <div>
+        <p class="sub">Day</p>
+        <div class="pick-row" data-pick-group="day" role="group" aria-label="Day">
+          <button type="button" aria-pressed="true">Thursday</button>
+          <button type="button" aria-pressed="false">Friday</button>
+          <button type="button" aria-pressed="false">Saturday</button>
+        </div>
+      </div>
+      <div>
+        <p class="sub">Time</p>
+        <div class="pick-row" data-pick-group="time" role="group" aria-label="Time">
+          <button type="button" aria-pressed="false">9:00 AM</button>
+          <button type="button" aria-pressed="true">11:30 AM</button>
+          <button type="button" aria-pressed="false">2:00 PM</button>
+        </div>
+      </div>
+      <button class="cta" type="button" id="bookPreview">Request this time</button>
+      <p class="book-note" id="bookNote" hidden></p>
+    </div>
+  </section>
+</main>
+<footer class="wrap-demo site-foot" id="call">
+  <p>Shoreline Mobile Detail. <a href="#book">Book online</a>. Concept rebuild by OC Web Work.</p>
+</footer>
+<script src="/js/demos.js"></script>
+</body>
+</html>
