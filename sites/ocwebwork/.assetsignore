@@ -1,0 +1,5 @@
+.wrangler
+functions
+worker.js
+wrangler.jsonc
+.assetsignore
