@@ -101,13 +101,11 @@
       <div>
         <p class="kicker">Websites for South Orange County trades and local shops</p>
         <h1>South OC businesses lose calls when their website looks broken on a phone.</h1>
-        <p class="hero-copy">We rebuild outdated websites for plumbers, auto shops, pool services, roofers and other local businesses around South Orange County, so the people who find you on Google Maps or hear about you from a neighbor can call, book, or get a quote without fighting your site.</p>
         <div class="btn-row">
           <a class="btn btn-accent" href="/book">Book a free 15-min call</a>
-          <a class="btn" href="/#preview">Get a free homepage preview</a>
+          <a class="btn" href="/#hour-preview">Get a preview sent in an hour</a>
         </div>
         <p class="hero-call"><a href="tel:+19498368430">Call or text (949) 836-8430</a></p>
-        <p class="hero-note">Local to South OC. You'll talk to Konnor, the person who builds your site.</p>
       </div>
       <div class="hero-visual">
         <div class="browser-frame">
@@ -290,6 +288,122 @@
   </section>
 
   <!-- testimonials: add only real, approved client quotes -->
+
+  <section class="section" id="demos">
+    <div class="wrap">
+      <h2>Sample concept rebuilds</h2>
+      <p class="section-intro">These are sample concept rebuilds, not live client sites. The shop names are made up so you can see the kind of layout we build for South OC trades and mobile services.</p>
+      <div class="demo-grid">
+        <article class="demo-card">
+          <p class="demo-kicker">Sample concept rebuild</p>
+          <h3>Plumber</h3>
+          <div class="demo-frame">
+            <div class="demo-bar"><span></span><span></span><span></span> tidewaterplumbing.example</div>
+            <div class="demo-site demo-plumb">
+              <div class="demo-top">
+                <strong>Tidewater Plumbing</strong>
+                <span>San Clemente</span>
+              </div>
+              <div class="demo-callbar">Call the shop <b>(949) 555-0142</b></div>
+              <div class="demo-body">
+                <p class="demo-hed">Leaks, drains, and water heaters, with a clear phone number up top.</p>
+                <ul>
+                  <li>Drain clearing</li>
+                  <li>Leak repair</li>
+                  <li>Water heater swap</li>
+                </ul>
+                <span class="demo-cta">Call now</span>
+              </div>
+            </div>
+          </div>
+          <p class="demo-cap">Made-up plumbing shop. Tap-to-call sits in the header, and the services are easy to scan on a phone.</p>
+        </article>
+
+        <article class="demo-card">
+          <p class="demo-kicker">Sample concept rebuild</p>
+          <h3>Auto shop</h3>
+          <div class="demo-frame">
+            <div class="demo-bar"><span></span><span></span><span></span> mesastreetauto.example</div>
+            <div class="demo-site demo-auto">
+              <div class="demo-top">
+                <strong>Mesa Street Auto</strong>
+                <span>Laguna Niguel</span>
+              </div>
+              <div class="demo-body">
+                <p class="demo-hed">Brakes, diagnostics, and oil service for daily drivers.</p>
+                <div class="demo-rows">
+                  <div><b>Brake inspection</b><span>Same week</span></div>
+                  <div><b>Check engine light</b><span>Call first</span></div>
+                  <div><b>Oil and filter</b><span>Walk-in mornings</span></div>
+                </div>
+                <span class="demo-cta">Call (949) 555-0188</span>
+              </div>
+            </div>
+          </div>
+          <p class="demo-cap">Made-up auto shop. Service rows and a call button stay readable on a small screen.</p>
+        </article>
+
+        <article class="demo-card">
+          <p class="demo-kicker">Sample concept rebuild</p>
+          <h3>Mobile booking</h3>
+          <div class="demo-frame">
+            <div class="demo-bar"><span></span><span></span><span></span> shorelinedetail.example</div>
+            <div class="demo-site demo-book" id="demoBook">
+              <div class="demo-top">
+                <strong>Shoreline Mobile Detail</strong>
+                <span>Dana Point</span>
+              </div>
+              <div class="demo-body">
+                <p class="demo-hed">Pick a service and a time. We come to the driveway.</p>
+                <div class="demo-picks" role="group" aria-label="Sample services">
+                  <button type="button" aria-pressed="true">Full detail</button>
+                  <button type="button" aria-pressed="false">Interior</button>
+                  <button type="button" aria-pressed="false">Wash</button>
+                </div>
+                <div class="demo-picks demo-times" role="group" aria-label="Sample times">
+                  <button type="button" aria-pressed="false">Thu 9:00 AM</button>
+                  <button type="button" aria-pressed="true">Thu 11:30 AM</button>
+                  <button type="button" aria-pressed="false">Fri 2:00 PM</button>
+                </div>
+                <span class="demo-cta">Request this time</span>
+              </div>
+            </div>
+          </div>
+          <p class="demo-cap">Made-up mobile detail service. The booking chips are a sample of the live scheduler layout.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="hour-band" id="hour-preview">
+    <div class="wrap hour-layout">
+      <div>
+        <h2>Get a preview sent in an hour</h2>
+        <p class="section-intro">Type your website and email. We'll send a homepage preview. No long form.</p>
+      </div>
+      <form class="hour-form" id="hourForm">
+        <div class="hp">
+          <label for="hourGotcha">Leave this blank</label>
+          <input id="hourGotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+        </div>
+        <input type="hidden" name="form_type" value="1-hour-preview">
+        <input type="hidden" name="page" value="/">
+        <div class="hour-fields">
+          <div class="fld">
+            <label for="hourSite">Your website</label>
+            <input id="hourSite" name="website" type="text" inputmode="url" required placeholder="yourbusiness.com" autocomplete="url">
+          </div>
+          <div class="fld">
+            <label for="hourEmail">Email</label>
+            <input id="hourEmail" name="email" type="email" required autocomplete="email">
+          </div>
+        </div>
+        <button class="btn btn-accent" type="submit">Get a preview sent in an hour</button>
+        <p class="form-note">We'll only use these to send the preview.</p>
+      </form>
+      <p class="form-status" data-form-status hidden aria-live="polite"></p>
+    </div>
+  </section>
 
   <section class="preview-band" id="preview">
     <div id="contact"></div>

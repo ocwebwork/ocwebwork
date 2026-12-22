@@ -73,9 +73,57 @@
     });
   }
 
+  function bindHourForm(form) {
+    if (!form) return;
+    var page = form.querySelector('[name="page"]');
+    if (page) page.value = location.pathname;
+    var status = form.parentNode.querySelector("[data-form-status]");
+    var btn = form.querySelector('button[type="submit"]');
+    var original = btn ? btn.textContent : "";
+
+    form.addEventListener("submit", async function (e) {
+      e.preventDefault();
+      if (form.querySelector('[name="_gotcha"]').value) return;
+      var website = form.website.value.trim();
+      var email = form.email.value.trim();
+      if (!website || website.indexOf(".") === -1) {
+        setStatus(status, "err", "Please enter your website, like yourbusiness.com.");
+        return;
+      }
+      if (!email || email.indexOf("@") === -1) {
+        setStatus(status, "err", "Please enter an email we can send the preview to.");
+        return;
+      }
+      if (status) {
+        status.hidden = true;
+        status.textContent = "";
+      }
+      btn.disabled = true;
+      btn.textContent = "Sending...";
+      try {
+        await postLead({
+          website: website,
+          current_website: website,
+          email: email,
+          form_type: "1-hour-preview",
+          page: form.page.value,
+          message: "1-hour preview request",
+          _gotcha: form._gotcha.value
+        });
+        form.hidden = true;
+        setStatus(status, "ok", "Got it. We'll send your preview within an hour. If it's urgent, call or text (949) 836-8430.");
+      } catch (err) {
+        btn.disabled = false;
+        btn.textContent = original;
+        setStatus(status, "err", "That didn't go through. Please try again, or email us directly at projects@ocwebwork.com.");
+      }
+    });
+  }
+
   window.OCWW = window.OCWW || {};
   window.OCWW.postLead = postLead;
   window.OCWW.setStatus = setStatus;
   bindPreviewForm(document.getElementById("previewForm"));
   bindPreviewForm(document.getElementById("contactForm"));
+  bindHourForm(document.getElementById("hourForm"));
 })();

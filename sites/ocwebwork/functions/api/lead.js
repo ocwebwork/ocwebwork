@@ -26,7 +26,15 @@ export async function onRequestPost(context) {
   const formType = clean(data.form_type, 40) || "preview";
   const name = clean(data.name, 120);
   const email = clean(data.email, 200);
-  if (!name || !email || email.indexOf("@") === -1) {
+  const website = clean(data.website || data.current_website, 300);
+  if (!email || email.indexOf("@") === -1) {
+    return json({ ok: false, error: "A valid email is required" }, 400);
+  }
+  if (formType === "1-hour-preview") {
+    if (!website || website.indexOf(".") === -1) {
+      return json({ ok: false, error: "A website is required" }, 400);
+    }
+  } else if (!name) {
     return json({ ok: false, error: "Name and email are required" }, 400);
   }
   if (formType === "booking" && !clean(data.slot_start_pt, 40)) {
@@ -36,7 +44,7 @@ export async function onRequestPost(context) {
   const payload = {
     name: name,
     business: clean(data.business, 160),
-    current_website: clean(data.current_website, 300),
+    current_website: website || clean(data.current_website, 300),
     email: email,
     phone: clean(data.phone, 40),
     message: clean(data.message, 4000),
